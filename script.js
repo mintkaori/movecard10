@@ -1,71 +1,71 @@
 // move cards data
-// image files: card1.png ~ card11.png
+// image files: "1. 걷기.png" ~ "11. 기어가기.png"
 const moveCards = [
   {
     id: 1,
-    name: "1\uBC88 \uCE74\uB4DC",
+    name: "1. 걷기",
     hp: 60,
-    image: "card1.png"
+    image: "1. 걷기.png"
   },
   {
     id: 2,
-    name: "2\uBC88 \uCE74\uB4DC",
+    name: "2. 뛰기",
     hp: 70,
-    image: "card2.png"
+    image: "2. 뛰기.png"
   },
   {
     id: 3,
-    name: "3\uBC88 \uCE74\uB4DC",
+    name: "3. 점핑",
     hp: 80,
-    image: "card3.png"
+    image: "3. 점핑.png"
   },
   {
     id: 4,
-    name: "4\uBC88 \uCE74\uB4DC",
+    name: "4. 호핑",
     hp: 70,
-    image: "card4.png"
+    image: "4. 호핑.png"
   },
   {
     id: 5,
-    name: "5\uBC88 \uCE74\uB4DC",
+    name: "5. 리핑",
     hp: 90,
-    image: "card5.png"
+    image: "5. 리핑.png"
   },
   {
     id: 6,
-    name: "6\uBC88 \uCE74\uB4DC",
+    name: "6. 스키핑",
     hp: 70,
-    image: "card6.png"
+    image: "6. 스키핑.png"
   },
   {
     id: 7,
-    name: "7\uBC88 \uCE74\uB4DC",
+    name: "7. 갤로핑",
     hp: 65,
-    image: "card7.png"
+    image: "7. 갤러핑.png"
   },
   {
     id: 8,
-    name: "8\uBC88 \uCE74\uB4DC",
+    name: "8. 사이드 스텝",
     hp: 75,
-    image: "card8.png"
+    image: "8. 사이드스텝.png"
   },
   {
     id: 9,
-    name: "9\uBC88 \uCE74\uB4DC",
+    name: "9. 슬라이딩",
     hp: 85,
-    image: "card9.png"
+    image: "9. 슬라이딩.png"
   },
   {
     id: 10,
-    name: "10\uBC88 \uCE74\uB4DC",
+    name: "10. 구르기",
     hp: 70,
-    image: "card10.png"
+    image: "10. 구르기.png"
   },
   {
     id: 11,
-    name: "11\uBC88 \uCE74\uB4DC",
+    name: "11. 기어가기",
     hp: 65,
-    image: "card11.png"
+    image: "11. 기어가기.png"
   }
 ];
 
@@ -101,14 +101,14 @@ function renderGallery() {
 // random draw (single card)
 function setupRandomDraw() {
   const randomCard = document.getElementById("random-card");
-  const drawAgainBtn = document.getElementById("draw-again");
-  if (!randomCard || !drawAgainBtn) return;
+  if (!randomCard) return;
 
   const frontTitle = randomCard.querySelector(".card-front .card-title");
   const frontHp = randomCard.querySelector(".card-front .card-hp");
   const frontImageFrame = randomCard.querySelector(".card-front .card-image-frame");
 
   function drawRandom() {
+    // 이미 돌고 있으면 무시
     if (randomCard.classList.contains("spinning")) return;
 
     randomCard.classList.add("spinning");
@@ -125,20 +125,10 @@ function setupRandomDraw() {
 
     setTimeout(() => {
       randomCard.classList.remove("spinning");
-      randomCard.classList.add("flipped");
     }, 900);
   }
 
   randomCard.addEventListener("click", () => {
-    const isFlipped = randomCard.classList.contains("flipped");
-    if (!isFlipped) {
-      drawRandom();
-    } else {
-      randomCard.classList.remove("flipped");
-    }
-  });
-
-  drawAgainBtn.addEventListener("click", () => {
     drawRandom();
   });
 }
@@ -171,4 +161,3 @@ document.addEventListener("DOMContentLoaded", () => {
   setupRandomDraw();
   setupViewToggle();
 });
-

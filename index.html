@@ -2,31 +2,56 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <title>남원주초 4학년 친구들을 위한 이동 움직임 카드</title>
+    <title>초등학교 4학년 기초 이동 움직임 카드</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header class="site-header">
-      <h1>남원주초 4학년 친구들을 위한 이동 움직임 카드</h1>
-      <p class="subtitle">포켓몬 카드 스타일의 움직임 갤러리 & 랜덤 뽑기</p>
+      <h1>초등학교 4학년 기초 이동 움직임 카드</h1>
+      <p class="subtitle">카드를 한눈에 보고, 무작위로 한 장씩 뽑아보세요.</p>
+      <div class="media-row">
+        <div class="qr-section">
+          <p class="qr-text">스마트폰 카메라로 QR 코드를 비추면 이 페이지를 바로 열 수 있어요.</p>
+          <img src="movecard_qr.png" alt="이동 움직임 카드 페이지 QR 코드" class="qr-image" />
+        </div>
+        <div class="video-section">
+          <p class="video-text">이동 움직임 설명 영상 보기</p>
+          <div class="video-frame">
+            <a
+              class="video-link"
+              href="https://www.youtube.com/watch?v=nS3uO4J78Cs"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="video-thumb-text">YouTube에서 이동 움직임 영상 보기</span>
+            </a>
+          </div>
+          <p class="video-text">
+            영상 주소:
+            <a href="https://www.youtube.com/watch?v=nS3uO4J78Cs" target="_blank" rel="noopener noreferrer">
+              https://www.youtube.com/watch?v=nS3uO4J78Cs
+            </a>
+          </p>
+        </div>
+      </div>
       <nav class="view-toggle">
-        <button class="toggle-button active" data-view="gallery">갤러리 보기</button>
-        <button class="toggle-button" data-view="random">랜덤 뽑기</button>
+        <button class="toggle-button active" data-view="gallery">전체 카드 보기</button>
+        <button class="toggle-button" data-view="random">무작위로 뽑기</button>
       </nav>
     </header>
 
     <main>
-      <!-- 갤러리 뷰 -->
+      <!-- ������ �� -->
       <section id="gallery-view" class="view-section active">
-        <h2 class="section-title">전체 카드 갤러리</h2>
+        <h2 class="section-title">전체 카드 모아보기</h2>
         <div id="card-grid" class="card-grid"></div>
       </section>
 
-      <!-- 랜덤 뽑기 뷰 -->
+      <!-- ���� �̱� �� -->
       <section id="random-view" class="view-section">
-        <h2 class="section-title">랜덤 이동 움직임 뽑기</h2>
-        <p class="helper-text">카드 뒷면을 클릭하거나 터치해서 움직임 카드를 랜덤으로 뽑아보세요.</p>
+        <h2 class="section-title">무작위 이동 움직임 뽑기</h2>
+        <p class="helper-text">카드를 눌러서 또는 움직여서 오늘 할 움직임 카드를 뽑아보세요.</p>
         <div class="random-card-wrapper">
           <div class="card random-card" id="random-card">
             <div class="card-inner">
@@ -36,26 +61,23 @@
                   <span class="card-hp">HP ?</span>
                 </div>
                 <div class="card-image-frame">
-                  <span class="mystery-text">랜덤 이동을 뽑아보세요!</span>
+                  <span class="mystery-text">어떤 움직임이 나올까요?</span>
                 </div>
               </div>
               <div class="card-face card-back">
                 <div class="card-back-inner">
                   <span class="back-logo">MOVE</span>
-                  <span class="back-sub">터치해서 뽑기</span>
+                  <span class="back-sub">움직여서 뽑기</span>
                 </div>
               </div>
             </div>
           </div>
-          <button id="draw-again" class="action-button" type="button">
-            다시 뽑기
-          </button>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>연구용 데모 페이지 · 카드 텍스트와 설명은 자유롭게 수정하세요.</p>
+      <p>이 페이지와 카드 텍스트는 연구 및 수업 목적으로만 사용해 주세요.</p>
     </footer>
 
     <script src="script.js"></script>
