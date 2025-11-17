@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>남원주초 4학년 친구들을 위한 이동 움직임 카드</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>남원주초 4학년 친구들을 위한 이동 움직임 카드</h1>
+      <p class="subtitle">포켓몬 카드 스타일의 움직임 갤러리 & 랜덤 뽑기</p>
+      <nav class="view-toggle">
+        <button class="toggle-button active" data-view="gallery">갤러리 보기</button>
+        <button class="toggle-button" data-view="random">랜덤 뽑기</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 갤러리 뷰 -->
+      <section id="gallery-view" class="view-section active">
+        <h2 class="section-title">전체 카드 갤러리</h2>
+        <div id="card-grid" class="card-grid"></div>
+      </section>
+
+      <!-- 랜덤 뽑기 뷰 -->
+      <section id="random-view" class="view-section">
+        <h2 class="section-title">랜덤 이동 움직임 뽑기</h2>
+        <p class="helper-text">카드 뒷면을 클릭하거나 터치해서 움직임 카드를 랜덤으로 뽑아보세요.</p>
+        <div class="random-card-wrapper">
+          <div class="card random-card" id="random-card">
+            <div class="card-inner">
+              <div class="card-face card-front">
+                <div class="card-header">
+                  <span class="card-title">???</span>
+                  <span class="card-hp">HP ?</span>
+                </div>
+                <div class="card-image-frame">
+                  <span class="mystery-text">랜덤 이동을 뽑아보세요!</span>
+                </div>
+              </div>
+              <div class="card-face card-back">
+                <div class="card-back-inner">
+                  <span class="back-logo">MOVE</span>
+                  <span class="back-sub">터치해서 뽑기</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button id="draw-again" class="action-button" type="button">
+            다시 뽑기
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>연구용 데모 페이지 · 카드 텍스트와 설명은 자유롭게 수정하세요.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
